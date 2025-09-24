@@ -13,6 +13,5 @@ public class Function1(ILogger<Function1> logger)
     public IActionResult Run([HttpTrigger(AuthorizationLevel.Function,  "post")] HttpRequest req)    {
         _logger.LogInformation("C# HTTP trigger function processed a request.");
         _logger.LogInformation("This is feature2 changes");
-        return new OkObjectResult("Welcome to Azure Functions!");
-    }
+        return new OkObjectResult("Welcome to Azure Functions! This is feature1");
 }
